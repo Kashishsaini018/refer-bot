@@ -17,7 +17,8 @@ from telegram.ext import (
 )
 
 # ================= CONFIG =================
-TOKEN = "8295042745:AAFoYAa1BTVZdSYLn_D3_SSLaHsbTezArjI"
+import os
+TOKEN = os.getenv("TOKEN")
 ADMIN_ID = 634380596
 BOT_USERNAME = "TreasureLink_Bot"
 
@@ -306,3 +307,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
